@@ -209,8 +209,8 @@ function renderEdit(){
 function grab(){if(!$('#f-title'))return;draft.title=$('#f-title').value;draft.type=$('#f-type').value;draft.color=$('#f-color').value;draft.note=$('#f-note').value;
   document.querySelectorAll('[data-s]').forEach(i=>draft.ranges[+i.dataset.s][0]=i.value);document.querySelectorAll('[data-e]').forEach(i=>draft.ranges[+i.dataset.e][1]=i.value)}
 /* ===== إعدادات Firebase: عدّلها بعد إنشاء المشروع (انظر README) ===== */
-const FB={apiKey:"YOUR_API_KEY",authDomain:"YOUR_PROJECT.firebaseapp.com",projectId:"YOUR_PROJECT",appId:"YOUR_APP_ID"};
-const OWNER_EMAIL="owner@example.com"; /* بريد مالك النظام (نفسه في firestore.rules) */
+const FB={apiKey:"AIzaSyBQy9tfhD_eOfaigvgVwJvRjc5R0CYsI4U",authDomain:"calendar-tallam-med.firebaseapp.com",projectId:"calendar-tallam-med",appId:"1:517195174685:web:2d9fdd2f989032f7dd47f4"};
+const OWNER_EMAIL="education.sh.md@gmail.com"; /* بريد مالك النظام (نفسه في firestore.rules) */
 /* ================================================================== */
 let db=null,au=null,user=null,role='none',allowedList=[],seeded=false,unsub=null;
 const cfgOk=()=>FB.apiKey&&!/^YOUR_/.test(FB.apiKey);
